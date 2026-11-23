@@ -1,9 +1,9 @@
 ---
-lastmod: 2024-11-07T07:00:00Z
+lastmod: 2026-11-23T22:15:00Z
 head:
   meta:
     - name: keywords
-      content: about, festival, robotics, ROBOCOMP
+      content: about, festival, robotics, ROBOCOMP, gallery, photos, stats, charts
     - name: author
       content: Iwo Strzeboński
     - name: copyright
@@ -31,3 +31,20 @@ Najważniejszą częścią Festiwalu Robotyki ROBOCOMP będą zawody robotów ro
 - Sumo, LEGO Sumo, Mini Sumo, Mikro Sumo - autonomiczne roboty mobilne, o ściśle określonych rozmiarach i wadze, walczą w celu wypchnięcia przeciwnika z ringu.
 - Linefollower (czyli F1 dla robotów) – pasjonujące wyścigi robotów podążających za czarną linią. Zadanie wydaje się proste – nie zgubić linii, jednak o zwycięstwie decydują setne części sekund.
 - Freestyle (kategoria bez ograniczeń) – jedynym kryterium oceny jest zainteresowanie i opinia publiczności. To właśnie widzowie za pomocą smsów zdecydują, która konstrukcja jest najlepsza.
+
+## Poprzednie edycje <br />naszego Festiwalu
+
+<!-- markdownlint-disable MD003 MD007 -->
+:dynamic-gallery
+<!-- markdownlint-enable MD003 MD007 -->
+
+## ROBOCOMP 2025 w liczbach
+
+<!-- markdownlint-disable MD003 MD007 -->
+:competitions-chart
+<!-- markdownlint-enable MD003 MD007 -->
+
+<!-- markdownlint-disable MD003 MD007 -->
+:stats-tables
+<!-- markdownlint-enable MD003 MD007 -->
+

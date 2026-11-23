@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-06-10T12:00:00Z
+lastmod: 2026-11-23T22:15:00Z
 head:
   meta:
     - name: keywords
@@ -16,13 +16,11 @@ head:
 
 # Regulaminy <br />Festiwalu Robotyki <br />ROBOCOMP 2026
 
-## Regulamin Główny i zgody
+## Regulamin główny
 
 - <a href="../docs/pdf/Regulamin Główny [PL].pdf" target="_blank">Regulamin Główny</a> (ostatnia aktualizacja: 26. sierpnia 2025, 18:00)
 - <a href="../docs/pdf/REGULAMIN-HALI-SPORTOWEJ-AKADEMII-GORNICZO-ogolny.pdf" target="_blank">Regulamin Hali Sportowej AGH</a> (ostatnia aktualizacja: 1. października 2023, 9:00)
 - <a href="../docs/pdf/REGULAMIN-KORZYSTANIA-Z-SALI-DO-GIER-SPORTOWYCH.pdf" target="_blank">Regulamin korzystania z sali do gier sportowych</a> (ostatnia aktualizacja: 1. października 2023, 9:00)
-- <a href="../docs/pdf/Zgoda na Uczestnictwo [PL].pdf" target="_blank">Zgoda na udział w zawodach osoby niepełnoletniej</a> (ostatnia aktualizacja: 29. lipca 2025, 11:00)
-- <a href="../docs/pdf/Zgoda RODO [PL].pdf" target="_blank">Zgoda na przetwarzanie danych osobowych</a> (ostatnia aktualizacja: 29. lipca 2025, 11:00)
 
 ## Regulaminy konkurencji
 
@@ -42,4 +40,9 @@ head:
   - <a href="../docs/pdf/competitions/AGH Drone Engineering - Slalom [EN].pdf" target="_blank">English version</a> (ostatnia aktualizacja: 10. czerwca 2026, 11:00)
 - <a href="../docs/pdf/competitions/AGH Drone Engineering - Cisza Radiowa [PL].pdf" target="_blank">Regulamin kategorii Cisza Radiowa</a> (ostatnia aktualizacja: 10. czerwca 2026, 11:00)
   - <a href="../docs/pdf/competitions/AGH Drone Engineering - Radio Silence [EN].pdf" target="_blank">English version</a> (ostatnia aktualizacja: 10. czerwca 2026, 11:00)
+
+## Zgody
+
+- <a href="../docs/pdf/Zgoda na Uczestnictwo [PL].pdf" target="_blank">Zgoda na udział w zawodach osoby niepełnoletniej</a> (ostatnia aktualizacja: 29. lipca 2025, 11:00)
+- <a href="../docs/pdf/Zgoda RODO [PL].pdf" target="_blank">Zgoda na przetwarzanie danych osobowych</a> (ostatnia aktualizacja: 29. lipca 2025, 11:00)
 
