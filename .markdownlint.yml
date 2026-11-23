@@ -25,9 +25,17 @@ MD049:
 MD050:
   style: asterisk
 
-# Duplicate headings are forbidden even when at different nesting levels.
-MD024:
-  allow_different_nesting: false
+# Duplicate headings are allowed because ::lang blocks contain #pl and #en sections.
+MD024: false
+
+# No space after hash is used for MDC named slots (#pl, #en).
+MD018: false
+
+# Multiple top-level headings (# H1) are allowed in ::lang blocks (#pl and #en).
+MD025: false
+
+# First line after frontmatter may be a ::lang or MDC component block.
+MD041: false
 
 # Ordered lists must use sequential numbering (1. 2. 3.), not all-ones (1. 1. 1.).
 MD029:
