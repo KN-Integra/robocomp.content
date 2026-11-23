@@ -1,0 +1,11 @@
+{
+  "hexagons": {
+    "animationDurationSeconds": 3,
+    "togglesPerSecond": 5,
+    "heroCursor": {
+      "minRadius": 2,
+      "maxRadius": 4,
+      "animationDurationSeconds": 0.8
+    }
+  }
+}
