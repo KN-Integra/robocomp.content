@@ -1,0 +1,5 @@
+# Snippets are reusable Markdown fragments, not standalone pages:
+# - they may start with ##, paragraphs, or ::lang blocks instead of H1
+MD041: false
+# - bilingual ::lang blocks legitimately contain matching headings per locale
+MD025: false

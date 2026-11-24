@@ -34,5 +34,5 @@ Click on a partner's logo to learn more about them!
 ::
 
 <!-- markdownlint-disable MD003 MD007 -->
-::big-footer{linkType="internal"}
+::partners-section{linkType="internal"}
 <!-- markdownlint-enable MD003 MD007 -->

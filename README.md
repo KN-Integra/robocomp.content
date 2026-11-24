@@ -138,6 +138,91 @@ you need to create file named `how-to-write-a-new-article.md`.
 To add new image you need to use the image storage such as [PostIMG](https://postimg.cc/) and copy the link to the image.
 Then you can use this link in your markdown file.
 
+## Translations (PL / EN)
+
+Pages support Polish (`pl`) and English (`en`) localization with automatic bidirectional fallback (`pl` ↔ `en`) when
+one language is omitted.
+
+1. **Page metadata (`title` and `description`)** — add an optional `i18n` block to the YAML preamble:
+
+   ```yaml
+   i18n:
+     pl:
+       title: Polski tytuł strony
+       description: Polski opis strony
+     en:
+       title: English page title
+       description: English page description
+   ```
+
+2. **Bilingual sections** — use `::lang` with `#pl` and `#en` slots (if one slot is omitted, the available one is
+   shown):
+
+   ```markdown
+   ::lang
+   #pl
+   ## Polski nagłówek
+
+   Treść po polsku.
+
+   #en
+   ## English heading
+
+   Content in English.
+   ::
+   ```
+
+3. **Single-language blocks** — show a section only for one locale using `::lang{pl}` or `::lang{en}`:
+
+   ```markdown
+   ::lang{pl}
+   Ten fragment wyświetli się wyłącznie w języku polskim.
+   ::
+   ```
+
+4. **Inline text** — translate a short phrase inside a heading or paragraph using `:lang`:
+
+   ```markdown
+   :lang{pl="Tekst po polsku" en="Text in English"}
+   ```
+
+## Reusable snippets
+
+Use snippets to share longer headings, notices, or recurring Markdown blocks (including `::lang` sections) across
+multiple pages without duplicating content.
+
+1. **Create a snippet file** inside `content/_snippets/<name>.md` (for example `content/_snippets/main-notice.md`).
+   - You can also place edition-specific overrides in `content/archive/<year>/_snippets/<name>.md`; archive pages check
+     their year folder first and fall back to the global snippet if none exists.
+   - Snippets may use subdirectories (e.g. `headers/event-intro`), letters, digits, `-`, and `_`, but segment names
+     cannot start with `_`, and `..`, `\`, spaces, or special characters are rejected.
+
+2. **Embed the snippet** in any `.md` file using `::content-snippet`:
+
+   ```markdown
+   <!-- markdownlint-disable MD003 MD007 -->
+   ::content-snippet{name="main-notice"}
+   ::
+   <!-- markdownlint-enable MD003 MD007 -->
+   ```
+
+   An optional `#fallback` slot can be provided inside `::content-snippet` in case the target snippet is missing:
+
+   ```markdown
+   ::content-snippet{name="main-notice"}
+   #fallback
+   Fallback text if the snippet is unavailable.
+   ::
+   ```
+
+3. **Validation, routing, and safety rules**:
+   - Snippet files are treated as partials (`_partial: true`): they do **not** create public page URLs and are excluded
+     from `/sitemap` and `/sitemap.xml`.
+   - In CI, files under `content/_snippets/*` (and `content/archive/<year>/_snippets/*`) do **not** require the SEO
+     preamble or `lastmod` updates, while `markdownlint` still runs using `content/_snippets/.markdownlint.yml` (`MD041`
+     and `MD025` are disabled for fragments).
+   - Cyclic references between snippets are blocked, and nesting is limited to a maximum depth of `5`.
+
 ## What you shouldn't do
 
 - You shouldn't edit nor remove any file in the `root` and `docs` directory.
