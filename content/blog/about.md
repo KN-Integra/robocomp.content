@@ -1,87 +1,284 @@
 ---
-lastmod: 2024-11-07T07:00:00Z
+lastmod: 2026-11-24T19:30:00Z
 i18n:
   pl:
-    title: Coś o nas i coś o ROBOCOMPie
-    description: Informacje o Kole Naukowym INTEGRA oraz Festiwalu Robotyki ROBOCOMP
+    title: O nas - Koło Naukowe INTEGRA i Festiwal Robotyki ROBOCOMP
+    description: Informacje o Kole Naukowym INTEGRA, Festiwalu ROBOCOMP, kategoriach zawodów i poprzednich edycjach.
   en:
-    title: About Us & ROBOCOMP
-    description: Information about the INTEGRA Student Research Club and the ROBOCOMP Robotics Festival
+    title: About Us - INTEGRA Student Research Club & ROBOCOMP
+    description: About the INTEGRA Student Research Club, ROBOCOMP Robotics Festival, categories, and past editions.
 head:
   meta:
     - name: keywords
-      content: about, festival, robotics, ROBOCOMP
+      content: about, integra, robocomp, festival, robotics, competitions, stats
     - name: author
-      content: Iwo Strzeboński
+      content: KN Integra
     - name: copyright
-      content: © 2025 KN Integra
+      content: © 2026 KN Integra
     - name: createdAt
       content: 2024-10-09T18:05:41Z
 ---
 
-::lang
+<!-- markdownlint-disable MD025 -->
+
+# :lang{pl="Koło Naukowe INTEGRA" en="INTEGRA Student Research Club"}
+
+<!-- markdownlint-disable MD003 MD007 -->
+::social-links
+---
+facebook: https://www.facebook.com/knintegra
+instagram: https://www.instagram.com/kn.integra/
+website: https://integra.agh.edu.pl/
+showLinkedinPlaceholder: true
+---
+::
+
+::about-feature-row
+---
+imageSrc: /photos/integra_photo_4.webp
+imageAltPl: Członkowie Koła Naukowego INTEGRA z robotami podczas zawodów Robotic Arena
+imageAltEn: INTEGRA Student Research Club members with robots at Robotic Arena
+imagePosition: left
+---
 #pl
+Koło Naukowe INTEGRA od ponad dekady działa przy Katedrze Automatyki i Robotyki na Wydziale Elektrotechniki, Automatyki,
+Informatyki i Inżynierii Biomedycznej Akademii Górniczo-Hutniczej w Krakowie. Zrzeszamy studentów z różnych wydziałów
+AGH, których łączy pasja do nowoczesnych technologii, automatyki, elektroniki, informatyki i mechaniki.
 
-# Coś o nas <br />i coś o ROBOCOMPie
-
-## Koło Naukowe INTEGRA
-
-Koło naukowe Integra od ponad 10 lat działa przy katedrze Automatyki i Robotyki na wydziale Elektrotechniki, Automatyki,
-Informatyki i Inżynierii Biomedycznej na AGH.
-Jego główną działalnością jest tworzenie oraz ciągłe udoskonalanie robotów mobilnych i autonomicznych.
-Zrzeszamy studentów z całej uczelni, którzy dzięki aktywnej pracy przy różnych projektach mogą rozwijać swoje
-umiejętności i zainteresowania.
-Nasze Koło nie zajmuje się wyłącznie działalnością naukową - Integra co roku organizuje również Festiwal Robotyki
-ROBOCOMP. Oprócz tego bierzemy aktywny udział w wielu konferencjach i warsztatach, na których prezentowaliśmy nasze
-projekty. Koło aktywnie uczestniczy także w akcjach charytatywnych, takich jak Szlachetna Paczka, czy Przyłbica dla
-Medyka - AGH.
-
-## ROBOCOMP
-
-Festiwal Robotyki ROBOCOMP to inicjatywa Koła Naukowego Integra działającego przy Katedrze Automatyki AGH.
-Pomysł wzbudził duże zainteresowanie władz uczelni i studentów. Główną atrakcją będą zawody robotów, wzorowane na
-podobnych imprezach, organizowanych w ośrodkach akademickich w całej Europie. Ponadto organizatorzy planują urozmaicić
-ten dzień pokazami profesjonalnych konstrukcji robotów, prezentacjami firm związanych z robotyką, elektroniką i
-automatyką.
-
-Najważniejszą częścią Festiwalu Robotyki ROBOCOMP będą zawody robotów rozegrywane w następujących kategoriach:
-
-- Sumo, LEGO Sumo, Mini Sumo, Mikro Sumo - autonomiczne roboty mobilne, o ściśle określonych rozmiarach i wadze, walczą
-  w celu wypchnięcia przeciwnika z ringu.
-- Linefollower (czyli F1 dla robotów) – pasjonujące wyścigi robotów podążających za czarną linią. Zadanie wydaje się
-  proste – nie zgubić linii, jednak o zwycięstwie decydują setne części sekund.
-- Freestyle (kategoria bez ograniczeń) – jedynym kryterium oceny jest zainteresowanie i opinia publiczności. To właśnie
-  widzowie za pomocą smsów zdecydują, która konstrukcja jest najlepsza.
+Naszą główną działalnością jest projektowanie, budowa i oprogramowywanie autonomicznych robotów mobilnych oraz
+inteligentnych systemów sterowania, dzięki czemu studenci przekuwają wiedzę akademicką w działające konstrukcje.
 
 #en
-
-# About Us <br />&amp; About ROBOCOMP
-
-## INTEGRA Student Research Club
-
-For over 10 years, the Integra Student Research Club has been active at the Department of Automatic Control and
+For over a decade, the INTEGRA Student Research Club has been active at the Department of Automatic Control and
 Robotics, Faculty of Electrical Engineering, Automatics, Computer Science and Biomedical Engineering at AGH University
-of Krakow.
-Its main activity is designing and continuously improving mobile and autonomous robots.
-We bring together students from across the university who develop their skills and passions by working actively on
-diverse engineering projects.
-Our Club does not focus solely on research — every year, Integra also organizes the ROBOCOMP Robotics Festival. In
-addition, we actively participate in conferences and workshops showcasing our projects, as well as charity initiatives
-such as Szlachetna Paczka and Przyłbica dla Medyka - AGH.
+of Krakow. We bring together students across AGH who share a passion for robotics, automation, electronics, and computer
+science.
 
-## ROBOCOMP
-
-The ROBOCOMP Robotics Festival is an initiative of the Integra Student Research Club at AGH University of Krakow.
-The idea sparked strong interest from both university authorities and students. Its main attraction is the robotics
-competition, modeled after similar academic events held across Europe. Organizers also enrich the day with showcases
-of professional robotic constructions and presentations by companies working in robotics, electronics, and automation.
-
-The centerpiece of the ROBOCOMP Robotics Festival is the robotics competition held in categories such as:
-
-- Sumo, LEGO Sumo, Mini Sumo, Micro Sumo — autonomous mobile robots of strictly defined dimensions and weight competing
-  to push their opponent out of the ring.
-- Linefollower (F1 for robots) — thrilling races of robots following a black line. The task sounds simple: do not lose
-  the track, yet victory is decided by hundredths of a second.
-- Freestyle (open category) — the sole judging criterion is audience engagement and votes. Spectators decide which
-  construction deserves the top prize.
+Our core mission is designing, building, and programming autonomous mobile robots and intelligent control systems,
+turning academic theory into real-world engineering projects.
 ::
+
+::about-feature-row
+---
+imageSrc: /photos/integra_photo_2.webp
+imageAltPl: Zespół Koła Naukowego INTEGRA prezentujący sześcionożnego robota Zebulon
+imageAltEn: INTEGRA Student Research Club team presenting the Zebulon hexapod robot
+imagePosition: right
+---
+#pl
+W dorobku Koła znajdują się dziesiątki autorskich projektów — od miniaturowego satelity KRAKsat wyniesionego w kosmos,
+przez nagradzane na zawodach hexapody Zebulon i autonomiczne bolidy wyścigowe F1TENTH, aż po platformy testowe
+Duckietown i roboty startujące w konkurencjach Sumo, Line Follower oraz BearRescue.
+
+Za osiągnięcia konstrukcyjne INTEGRA została uhonorowana m.in. Nagrodą Ministra Edukacji i Nauki. Oprócz pracy nad
+robotami prezentujemy nasze projekty na konferencjach i warsztatach oraz angażujemy się w inicjatywy charytatywne,
+takie jak Szlachetna Paczka czy Przyłbica dla Medyka – AGH.
+
+#en
+Our club has delivered dozens of original projects — from the KRAKsat CubeSat launched into space, through
+award-winning Zebulon hexapods and autonomous F1TENTH racing vehicles, to Duckietown testbeds and competition robots in
+Sumo, Line Follower, and BearRescue.
+
+For its engineering achievements, INTEGRA received the Minister of Education and Science Award. Beyond robotics R&D, we
+showcase our work at conferences and workshops and take part in charity initiatives such as Szlachetna Paczka and
+Przyłbica dla Medyka – AGH.
+::
+<!-- markdownlint-enable MD003 MD007 -->
+
+# ROBOCOMP
+
+<!-- markdownlint-disable MD003 MD007 -->
+::social-links
+---
+facebook: https://www.facebook.com/festiwal.robocomp/
+instagram: https://www.instagram.com/festiwal_robocomp/
+showLinkedinPlaceholder: true
+---
+::
+
+::about-feature-row
+---
+imageSrc: /photos/9file(1).webp
+imageAltPl: Zespół organizatorów Festiwalu Robotyki ROBOCOMP na Hali Sportowej AGH
+imageAltEn: ROBOCOMP Robotics Festival organizing team at the AGH Sports Hall
+imagePosition: left
+---
+#pl
+Festiwal Robotyki ROBOCOMP to flagowa inicjatywa Koła Naukowego INTEGRA i jedno z największych wydarzeń robotycznych w
+Polsce południowej. Odbywa się co roku w Hali Sportowej AGH w Krakowie, gromadząc setki konstruktorów z Polski i
+zagranicy — od uczniów i studentów po doświadczone zespoły inżynierskie.
+
+Wydarzenie wzorowane jest na międzynarodowych turniejach akademickich i pozostaje całkowicie otwarte dla widzów, a wstęp
+na halę jest bezpłatny.
+
+#en
+The ROBOCOMP Robotics Festival is the flagship initiative of the INTEGRA Student Research Club and one of the largest
+robotics events in southern Poland. Held annually at the AGH Sports Hall in Krakow, it attracts hundreds of builders
+from Poland and abroad — from school and university students to seasoned engineering teams.
+
+Modeled after international academic tournaments, the festival is open to the public with free admission for all
+spectators.
+::
+
+::about-feature-row
+---
+imageSrc: /photos/8file(1).webp
+imageAltPl: Rywalizacja robotów oraz trybuny pełne widzów podczas Festiwalu Robotyki ROBOCOMP
+imageAltEn: Robot competitions and spectators in the stands during the ROBOCOMP Robotics Festival
+imagePosition: right
+---
+#pl
+Największą atrakcją festiwalu są emocjonujące zawody autonomicznych robotów rozgrywane w zróżnicowanych kategoriach — od
+szybkich wyścigów Line Follower i pojedynków Sumo, po starcia robotów bojowych i kreatywne konstrukcje Freestyle.
+
+Rywalizacji towarzyszy strefa wystawowa firm z branży robotyki, automatyki i elektroniki, pokazy kół naukowych oraz
+warsztaty robotyczne przygotowane z myślą o młodszych i starszych uczestnikach.
+
+#en
+The centerpiece of the festival is the thrilling competition of autonomous robots across diverse categories — from
+high-speed Line Follower races and Sumo bouts to combat robots and inventive Freestyle builds.
+
+Alongside the tournaments, visitors can explore an industry exhibition zone featuring robotics, automation, and
+electronics companies, student club demos, and hands-on robotics workshops for all ages.
+::
+<!-- markdownlint-enable MD003 MD007 -->
+
+# :lang{pl="Kategorie zawodów" en="Competition Categories"}
+
+<!-- markdownlint-disable MD003 MD007 -->
+:::competition-categories-grid
+::competition-category-card
+---
+titlePl: Sumo
+titleEn: Sumo
+iconSrc: /icons/sumo_icon.png
+photoSrc: /photos/sumo_photo.png
+regulationsUrl: /blog/regulations
+---
+#pl
+Klasyczne pojedynki autonomicznych robotów mobilnych (Mega, Standard, Mini i Micro Sumo), których celem jest wykrycie
+przeciwnika i wypchnięcie go poza okrągły ring dohyo.
+
+#en
+Classic bouts of autonomous mobile robots (Mega, Standard, Mini, and Micro Sumo) competing to locate their opponent and
+push them out of the circular dohyo ring.
+::
+
+::competition-category-card
+---
+titlePl: LEGO Sumo
+titleEn: LEGO Sumo
+iconSrc: /icons/lego_sumo_icon.png
+photoSrc: /photos/lego_sumo_photo.png
+regulationsUrl: /docs/pdf/competitions/LEGO Sumo [PL].pdf
+directDownload: true
+---
+#pl
+Zacięte starcia na ringu konstruowane wyłącznie z oryginalnych elementów LEGO (w klasach Standard oraz Light), w których
+liczy się sprytny projekt mechaniczny i precyzyjny algorytm.
+
+#en
+Fierce ring battles built exclusively from genuine LEGO parts (Standard and Light classes), combining clever mechanical
+design with smart autonomous control.
+::
+
+::competition-category-card
+---
+titlePl: Line Follower
+titleEn: Line Follower
+iconSrc: /icons/linefollower_icon.png
+photoSrc: /photos/linefollower_photo.png
+regulationsUrl: /blog/regulations
+---
+#pl
+Formuła 1 dla robotów (Standard, Enhanced i LEGO) — błyskawiczne wyścigi autonomicznych maszyn pokonujących zawiłą trasę
+wyznaczoną przez czarną linię, gdzie decydują setne sekundy.
+
+#en
+Formula 1 for robots (Standard, Enhanced, and LEGO) — high-speed races of autonomous machines following a twisting black
+line where hundredths of a second decide victory.
+::
+
+::competition-category-card
+---
+titlePl: Smash Bots Mini
+titleEn: Smash Bots Mini
+iconSrc: /icons/smash_bot_icon.png
+photoSrc: /photos/smash_bot_photo.png
+regulationsUrl: /docs/pdf/competitions/Smash Bots Mini [PL].pdf
+directDownload: true
+---
+#pl
+Widowiskowe i bezkompromisowe starcia lekkich robotów bojowych o masie do 454 g w zamkniętej arenie — liczą się
+wytrzymałość konstrukcji, strategia oraz skuteczne uzbrojenie.
+
+#en
+Spectacular, uncompromising clashes of lightweight combat robots up to 454 g inside an enclosed arena, testing
+structural toughness, strategy, and active weaponry.
+::
+
+::competition-category-card
+---
+titlePl: Micromouse
+titleEn: Micromouse
+iconSrc: /icons/micro_mouse_icon.png
+photoSrc: /photos/micro_mouse_photo.png
+regulationsUrl: /docs/pdf/competitions/Micromouse [PL].pdf
+directDownload: true
+---
+#pl
+Autonomiczne miniroboty o wymiarach do 160 × 160 mm samodzielnie badają nieznany labirynt, mapują trasę i wykonują
+kolejne przejazdy z maksymalną prędkością w drodze do celu.
+
+#en
+Autonomous mini-robots up to 160 × 160 mm explore an unknown maze, map the optimal path, and execute high-speed runs
+toward the center goal.
+::
+
+::competition-category-card
+---
+titlePl: Robosprint
+titleEn: Robosprint
+iconSrc: /icons/robo_sprint_icon.png
+photoSrc: /photos/robo_sprint_photo.png
+regulationsUrl: /docs/pdf/competitions/Robosprint [PL].pdf
+directDownload: true
+---
+#pl
+Dynamiczne wyścigi robotów kroczących wyposażonych w kończyny mechaniczne o co najmniej dwóch stopniach swobody,
+pokonujących dystans w jak najkrótszym czasie.
+
+#en
+Dynamic races of walking robots equipped with articulated legs of at least two degrees of freedom, sprinting to cross
+the course in the shortest time.
+::
+
+::competition-category-card
+---
+titlePl: Freestyle
+titleEn: Freestyle
+iconSrc: /icons/freestyle_icon.png
+photoSrc: /photos/freestyle_photo.png
+regulationsUrl: /docs/pdf/competitions/Freestyle [PL].pdf
+directDownload: true
+---
+#pl
+Kategoria otwarta bez ograniczeń konstrukcyjnych — liczą się kreatywność, innowacyjność i praktyczne wykonanie projektu,
+oceniane zarówno przez jury, jak i publiczność.
+
+#en
+Open category with no build constraints — celebrating creativity, innovation, and craftsmanship judged by both the jury
+and the festival audience.
+::
+:::
+<!-- markdownlint-enable MD003 MD007 -->
+
+# :lang{pl="Organizatorzy" en="Organizers"}
+
+# :lang{pl="Poprzednie edycje" en="Previous Editions"}
+
+<!-- markdownlint-disable MD003 MD007 -->
+:previous-editions-stats
+
+:dynamic-gallery
+<!-- markdownlint-enable MD003 MD007 -->
