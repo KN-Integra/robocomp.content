@@ -1,8 +1,19 @@
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 
 const PALETTE_KEYS = ['blue', 'red', 'black', 'dark-1', 'dark-2', 'dark-3', 'white', 'light-1', 'light-2']
 const HEX_COLOR_RE = /^#?([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$/
+const CONTENT_ROUTE_RE = /^\/(blog|docs|archive)(?:\/|$)/
+
+function hasControlCharacter(value) {
+  for (let i = 0; i < value.length; i++) {
+    const code = value.charCodeAt(i)
+    if (code <= 0x1f || code === 0x7f) {
+      return true
+    }
+  }
+  return false
+}
 
 function isPlainObject(value) {
   return typeof value === 'object' && value !== null && !Array.isArray(value)
@@ -137,9 +148,151 @@ function validateDisplay(errors) {
   }
 }
 
+function validateNavigationPath(rawPath, context, errors) {
+  if (typeof rawPath !== 'string') {
+    errors.push(`${context}.path: must be a non-empty string, got ${JSON.stringify(rawPath)}`)
+    return null
+  }
+
+  const trimmed = rawPath.trim()
+  if (!trimmed || hasControlCharacter(trimmed) || trimmed.includes('\\')) {
+    errors.push(`${context}.path: invalid path ${JSON.stringify(rawPath)}`)
+    return null
+  }
+
+  if (trimmed.startsWith('/')) {
+    if (trimmed.startsWith('//')) {
+      errors.push(`${context}.path: protocol-relative path "${trimmed}" is not allowed`)
+      return null
+    }
+
+    const withoutQueryOrHash = (trimmed.split(/[?#]/)[0] || '').replace(/\/+$/, '') || '/'
+    if (withoutQueryOrHash.split('/').some((seg) => seg === '..' || seg === '.')) {
+      errors.push(`${context}.path: path traversal segment in "${trimmed}" is not allowed`)
+      return null
+    }
+
+    if (CONTENT_ROUTE_RE.test(withoutQueryOrHash)) {
+      const rel = withoutQueryOrHash.slice(1)
+      const directFile = resolve(process.cwd(), 'content', `${rel}.md`)
+      const indexFile = resolve(process.cwd(), 'content', rel, 'index.md')
+      if (!existsSync(directFile) && !existsSync(indexFile)) {
+        errors.push(`${context}.path: target Markdown file not found for "${trimmed}" (checked content/${rel}.md and content/${rel}/index.md)`)
+      }
+    }
+
+    return trimmed
+  }
+
+  const lower = trimmed.toLowerCase()
+  if (lower.startsWith('http://') || lower.startsWith('https://')) {
+    try {
+      const parsed = new URL(trimmed)
+      if (parsed.protocol === 'http:' || parsed.protocol === 'https:') {
+        return trimmed
+      }
+    } catch {
+      // fall through to error
+    }
+  }
+
+  errors.push(`${context}.path: must start with "/" or be a valid http(s) URL, got ${JSON.stringify(rawPath)}`)
+  return null
+}
+
+function validateNavigationLabel(rawLabel, context, errors) {
+  if (typeof rawLabel === 'string') {
+    if (rawLabel.trim().length === 0) {
+      errors.push(`${context}.label: string label must not be empty`)
+    }
+    return
+  }
+
+  if (!isPlainObject(rawLabel)) {
+    errors.push(`${context}.label: must be a non-empty string or an object with "pl"/"en" keys`)
+    return
+  }
+
+  validateAllowedKeys(rawLabel, ['pl', 'en'], `${context}.label`, errors)
+
+  let hasLocaleValue = false
+  for (const localeKey of ['pl', 'en']) {
+    if (localeKey in rawLabel && rawLabel[localeKey] !== undefined) {
+      if (typeof rawLabel[localeKey] !== 'string' || rawLabel[localeKey].trim().length === 0) {
+        errors.push(`${context}.label.${localeKey}: must be a non-empty string`)
+      } else {
+        hasLocaleValue = true
+      }
+    }
+  }
+
+  if (!hasLocaleValue) {
+    errors.push(`${context}.label: must specify at least one non-empty "pl" or "en" translation`)
+  }
+}
+
+function validateNavigation(errors) {
+  const path = 'preferences/navigation.json'
+  const data = loadJsonFile(path, errors)
+  if (data === null) {
+    return
+  }
+
+  if (!isPlainObject(data)) {
+    errors.push(`${path}: root value must be a JSON object`)
+    return
+  }
+
+  validateAllowedKeys(data, ['header', 'footer'], path, errors)
+
+  for (const sectionName of ['header', 'footer']) {
+    if (!(sectionName in data)) {
+      errors.push(`${path}: missing required section "${sectionName}"`)
+      continue
+    }
+
+    const section = data[sectionName]
+    if (!Array.isArray(section)) {
+      errors.push(`${path}.${sectionName}: must be an array`)
+      continue
+    }
+
+    const seenPaths = new Set()
+    section.forEach((item, index) => {
+      const context = `${path}.${sectionName}[${index}]`
+      if (!isPlainObject(item)) {
+        errors.push(`${context}: must be an object`)
+        return
+      }
+
+      validateAllowedKeys(item, ['path', 'label', 'external'], context, errors)
+
+      const validPath = validateNavigationPath(item.path, context, errors)
+      if (validPath !== null) {
+        if (seenPaths.has(validPath)) {
+          errors.push(`${context}.path: duplicate path "${validPath}" in ${sectionName}`)
+        } else {
+          seenPaths.add(validPath)
+        }
+      }
+
+      if ('external' in item && item.external !== undefined && typeof item.external !== 'boolean') {
+        errors.push(`${context}.external: must be a boolean if provided`)
+      }
+
+      if (!('label' in item)) {
+        errors.push(`${context}: missing required key "label"`)
+      } else {
+        validateNavigationLabel(item.label, context, errors)
+      }
+    })
+  }
+}
+
 const errors = []
 validatePalette(errors)
 validateDisplay(errors)
+validateNavigation(errors)
 
 if (errors.length > 0) {
   for (const err of errors) {
@@ -148,4 +301,6 @@ if (errors.length > 0) {
   process.exit(1)
 }
 
-console.log('Preferences validation passed: preferences/palette.json and preferences/display.json are valid.')
+console.log(
+  'Preferences validation passed: preferences/palette.json, preferences/display.json, and preferences/navigation.json are valid.'
+)
