@@ -6,6 +6,15 @@
       "minRadius": 2,
       "maxRadius": 4,
       "animationDurationSeconds": 0.8
+    },
+    "heroPhotoShowcase": {
+      "initialDelaySeconds": 1.2,
+      "visibleDurationSeconds": 6,
+      "closedDurationSeconds": 2,
+      "transitionDurationSeconds": 1.2
     }
+  },
+  "organizersCarousel": {
+    "scrollSpeedPxPerSecond": 55
   }
 }

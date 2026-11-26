@@ -19,18 +19,18 @@ head:
       content: 2024-10-09T18:05:41Z
 ---
 
+:content-snippet{name="mail_box"}
+
+:content-snippet{name="become-partner"}
+
 ::lang
 #pl
 
-# Kontakt
-
-## Siedziba Koła
+# Siedziba Koła
 
 #en
 
-# Contact
-
-## Club Headquarters
+# Club Headquarters
 
 ::
 
@@ -51,40 +51,4 @@ ul. Czarnowiejska 30/4<br />
 </div>
 
 </div>
-<!-- markdownlint-enable MD013 -->
-
-::lang
-#pl
-
-## Organizatorzy
-
-#en
-
-## Organizers
-
-::
-
-- **:lang{pl="Organizator Główny" en="Main Organizer"}**: Andrzej Piotrowski
-- **:lang{pl="Koordynator ds. Designu" en="Design Coordinator"}**: Jan Szot
-- **:lang{pl="Koordynator ds. Technicznych" en="Technical Coordinator"}**: Adam Maciuga
-- **:lang{pl="Koordynator ds. Uczestników" en="Participants Coordinator"}**: Iwo Strzeboński
-- **:lang{pl="Koordynator ds. Promocji i Marketingu" en="Promotion & Marketing Coordinator"}**: Anna Niezgoda
-
-::lang
-#pl
-
-## Dane Kontaktowe
-
-#en
-
-## Contact Details
-
-::
-
-<!-- markdownlint-disable MD013 -->
-- **:lang{pl="Kontakt Główny" en="Main Contact"}**: [kontakt@robocomp.info](mailto:kontakt@robocomp.info)
-- **:lang{pl="Kontakt z Kołem Naukowym KN Integra" en="KN Integra Student Research Club Contact"}**: [kontakt.knintegra@gmail.com](mailto:kontakt.knintegra@gmail.com)
-- **:lang{pl="Sponsoring i Współprace" en="Sponsorship & Partnerships"}**: [rzecznik.integra@gmail.com](mailto:rzecznik.integra@gmail.com)
-- **:lang{pl="Kontakt z Zarządem" en="Board Contact"}**: [integra@agh.edu.pl](mailto:integra@agh.edu.pl)
-- **:lang{pl="Tel" en="Phone"}**: [+48 782 813 331](tel:+48782813331)
 <!-- markdownlint-enable MD013 -->

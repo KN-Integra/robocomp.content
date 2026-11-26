@@ -1,11 +1,11 @@
 ::lang
 #pl
 
-## Chcesz zostać naszym partnerem?
+# Chcesz zostać naszym partnerem?
 
 #en
 
-## Want to become our partner?
+# Want to become our partner?
 ::
 
 <!-- markdownlint-disable MD033 -->

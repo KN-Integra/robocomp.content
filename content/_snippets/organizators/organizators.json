@@ -1,0 +1,38 @@
+[
+	{
+		"organizator": {
+			"name": "Mateusz Karpiak",
+			"title_pl": "Koordynator główny",
+			"title_en": "Head Coordinator",
+			"contact": null,
+			"photo": "mateusz_karpiak_koordynator_glowny.webp"
+		}
+	},
+	{
+		"organizator": {
+			"name": "Szymon Bałys",
+			"title_pl": "Kontakt",
+			"title_en": "Contact",
+			"contact": null,
+			"photo": "szymon_balys_kontakt.webp"
+		}
+	},
+	{
+		"organizator": {
+			"name": "Krzysztof Kopecki",
+			"title_pl": "PR",
+			"title_en": "PR",
+			"contact": null,
+			"photo": "krzysztof_kopecki_pr.webp"
+		}
+	},
+	{
+		"organizator": {
+			"name": "Jan Szot",
+			"title_pl": "Technika",
+			"title_en": "Technical",
+			"contact": null,
+			"photo": "jan_szot_technika.webp"
+		}
+	}
+]

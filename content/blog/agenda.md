@@ -44,13 +44,13 @@ scheduleName: robots
 ::lang
 #pl
 
-## Adres i wskazówki dojazdu
+# Adres i wskazówki dojazdu
 
 ### Adres
 
 #en
 
-## Address & Directions
+# Address & Directions
 
 ### Address
 
