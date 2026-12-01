@@ -19,5 +19,5 @@ head:
 Naciśnij logo danego partnera, aby dowiedzieć się więcej o nim więcej!
 
 <!-- markdownlint-disable MD003 MD007 -->
-::big-footer{linkType="internal"}
+::partners-section{linkType="internal"}
 <!-- markdownlint-enable MD003 MD007 -->

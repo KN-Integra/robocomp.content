@@ -1,0 +1,76 @@
+{
+  "header": [
+    {
+      "path": "/blog/about",
+      "label": {
+        "pl": "O\u00A0Nas",
+        "en": "About\u00A0Us"
+      }
+    },
+    {
+      "path": "/blog/agenda",
+      "label": {
+        "pl": "Harmonogram",
+        "en": "Schedule"
+      }
+    },
+    {
+      "path": "/blog/partners",
+      "label": {
+        "pl": "Partnerzy",
+        "en": "Partners"
+      }
+    },
+    {
+      "path": "/blog/contact",
+      "label": {
+        "pl": "Kontakt",
+        "en": "Contact"
+      }
+    },
+    {
+      "path": "/blog/regulations",
+      "label": {
+        "pl": "Regulaminy",
+        "en": "Regulations"
+      }
+    },
+    {
+      "path": "/registration",
+      "label": {
+        "pl": "Rejestracja",
+        "en": "Registration"
+      }
+    }
+  ],
+  "footer": [
+    {
+      "path": "/blog/about",
+      "label": {
+        "pl": "O nas",
+        "en": "About us"
+      }
+    },
+    {
+      "path": "/blog/regulations",
+      "label": {
+        "pl": "Regulamin",
+        "en": "Regulations"
+      }
+    },
+    {
+      "path": "/blog/contact",
+      "label": {
+        "pl": "Kontakt",
+        "en": "Contact"
+      }
+    },
+    {
+      "path": "/xillith",
+      "label": {
+        "pl": "Panel admina",
+        "en": "Admin panel"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+name: Validate preferences
+
+on:
+  push:
+    paths:
+      - 'preferences/**/*.json'
+      - '.github/scripts/validate-preferences.mjs'
+  pull_request:
+    paths:
+      - 'preferences/**/*.json'
+      - '.github/scripts/validate-preferences.mjs'
+
+jobs:
+  validate-preferences:
+    name: Validate preferences JSON files
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validate preferences
+        run: node .github/scripts/validate-preferences.mjs

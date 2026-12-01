@@ -1,0 +1,35 @@
+{
+  "from": "noreply@example.com",
+  "fromName": "Festiwal Robotyki ROBOCOMP",
+  "contactForm": {
+    "to": "kontakt@example.com",
+    "organizer": {
+      "subjectPrefix": "[ROBOCOMP Kontakt]",
+      "heading": "Nowa wiadomość z formularza kontaktowego",
+      "intro": "Otrzymano nową wiadomość wysłaną przez formularz kontaktowy na stronie ROBOCOMP.",
+      "footer": "Odpowiedz bezpośrednio na tę wiadomość, aby skontaktować się z nadawcą."
+    },
+    "confirmation": {
+      "subjectPrefix": {
+        "pl": "[ROBOCOMP] Potwierdzenie otrzymania wiadomości:",
+        "en": "[ROBOCOMP] Confirmation of your message:"
+      },
+      "heading": {
+        "pl": "Dziękujemy za wiadomość",
+        "en": "Thank you for your message"
+      },
+      "intro": {
+        "pl": "Otrzymaliśmy Twoją wiadomość i odpowiemy na nią najszybciej jak to możliwe.",
+        "en": "We have received your message and will get back to you as soon as possible."
+      },
+      "summaryHeading": {
+        "pl": "Podsumowanie przesłanej wiadomości:",
+        "en": "Summary of your message:"
+      },
+      "footer": {
+        "pl": "Pozdrawiamy,\nZespół Organizacyjny Festiwalu Robotyki ROBOCOMP",
+        "en": "Best regards,\nROBOCOMP Robotics Festival Organizing Team"
+      }
+    }
+  }
+}

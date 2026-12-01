@@ -25,6 +25,9 @@ jobs:
       with:
         fetch-depth: 0
 
+    - name: Validate preferences
+      run: node .github/scripts/validate-preferences.mjs
+
     - name: Github REST API Call
       # env:
       #   CI_TOKEN: ${{ secrets.GITHUB_TOKEN }}
