@@ -6,7 +6,10 @@ titlePl: Sumo
 titleEn: Sumo
 iconSrc: /icons/sumo_icon.webp
 photoSrc: /photos/sumo_photo.webp
-regulationsUrl: /blog/regulations
+regulationsUrls:
+  - /docs/pdf/competitions/Sumo [PL].pdf
+  - /docs/pdf/competitions/Mega Sumo [PL].pdf
+directDownload: true
 ---
 #pl
 Klasyczne pojedynki autonomicznych robotów mobilnych (Mega, Standard, Mini i Micro Sumo), których celem jest wykrycie
@@ -41,7 +44,11 @@ titlePl: Line Follower
 titleEn: Line Follower
 iconSrc: /icons/linefollower_icon.webp
 photoSrc: /photos/linefollower_photo.webp
-regulationsUrl: /blog/regulations
+regulationsUrls:
+  - /docs/pdf/competitions/Line Follower Standard [PL].pdf
+  - /docs/pdf/competitions/Line Follower Enhanced [PL].pdf
+  - /docs/pdf/competitions/LEGO Line Follower [PL].pdf
+directDownload: true
 ---
 #pl
 Formuła 1 dla robotów (Standard, Enhanced i LEGO) — błyskawiczne wyścigi autonomicznych maszyn pokonujących zawiłą trasę

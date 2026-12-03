@@ -10,6 +10,15 @@
 	},
 	{
 		"organizator": {
+			"name": "Wiktor Hrymak",
+			"title_pl": "Koordynator PR",
+			"title_en": "PR Coordinator",
+			"contact": null,
+			"photo": "wiktor_hrymak_koordynator_pr.webp"
+		}
+	},
+	{
+		"organizator": {
 			"name": "Szymon Bałys",
 			"title_pl": "Kontakt",
 			"title_en": "Contact",

@@ -1,8 +1,8 @@
 {
-  "from": "noreply@example.com",
+  "from": "noreply@robocomp.dev",
   "fromName": "Festiwal Robotyki ROBOCOMP",
   "contactForm": {
-    "to": "kontakt@example.com",
+    "to": "kontakt@robocomp.dev",
     "organizer": {
       "subjectPrefix": "[ROBOCOMP Kontakt]",
       "heading": "Nowa wiadomość z formularza kontaktowego",
@@ -10,6 +10,7 @@
       "footer": "Odpowiedz bezpośrednio na tę wiadomość, aby skontaktować się z nadawcą."
     },
     "confirmation": {
+      "replyTo": "kontakt@robocomp.dev",
       "subjectPrefix": {
         "pl": "[ROBOCOMP] Potwierdzenie otrzymania wiadomości:",
         "en": "[ROBOCOMP] Confirmation of your message:"
