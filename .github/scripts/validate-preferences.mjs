@@ -459,10 +459,13 @@ function validateMail(errors) {
   } else {
     validateAllowedKeys(
       confirmation,
-      ['subjectPrefix', 'heading', 'intro', 'summaryHeading', 'footer'],
+      ['replyTo', 'subjectPrefix', 'heading', 'intro', 'summaryHeading', 'footer'],
       `${path}.contactForm.confirmation`,
       errors
     )
+    if ('replyTo' in confirmation && confirmation.replyTo !== undefined) {
+      validateMailEmail(confirmation.replyTo, `${path}.contactForm.confirmation.replyTo`, errors)
+    }
     validateLocalizedMailText(confirmation.subjectPrefix, `${path}.contactForm.confirmation.subjectPrefix`, errors, {
       maxLength: 120
     })
