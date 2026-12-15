@@ -25,7 +25,7 @@
 
   <div class="partner-cta-contact">
     <p class="partner-cta-contact-heading">
-      <lang pl="Kontakt z organizatorami" en="Contact the organizers"></lang>
+      <lang pl="Kontakt z organizatoramii" en="Contact the organizers"></lang>
     </p>
     <ul class="partner-cta-list">
       <li>
